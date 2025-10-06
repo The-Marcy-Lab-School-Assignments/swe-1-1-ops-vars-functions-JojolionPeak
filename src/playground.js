@@ -53,7 +53,7 @@ const getLarger = (num1, num2) => {
 };
 
 const isValidAge = (age) => {
-  if (age <= 120) {
+  if (age <= 120 && age > 0) {
     return true;
   } else {
     return false;
