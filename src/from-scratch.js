@@ -31,19 +31,15 @@ const formatPrice = (price) => {
 
 // Function Logic Functions
 const getLarger = (num1, num2) => {
-  if (num1 !== num2) {
     if (num1 > num2) {
       return num1;
     } else {
       return num2;
     };
-  } else {
-    return "The two numbers are equal.";
-  };
 };
 
 const isValidAge = (age) => {
-  if (age <= 120 && age > 0) {
+  if (age <= 120 && age >= 0) {
     return true;
   } else {
     return false;
